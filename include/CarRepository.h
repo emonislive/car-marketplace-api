@@ -2,6 +2,7 @@
 
 #include "Car.h"
 #include "Database.h"
+#include "CarSearchOptions.h"
 
 #include <vector>
 #include <iostream>
@@ -11,7 +12,7 @@ class CarRepository
 {
 public:
     CarRepository(Database &database);
-    
+
     // CREATE
     bool addCar(const Car &car);
 
@@ -21,9 +22,15 @@ public:
 
     // UPDATE
     bool updateCar(int id, const Car &car);
-    
+
     // DELETE
     bool deleteCar(int id);
+
+    // SEARCH
+    std::vector<Car> searchCars(const CarSearchOptions &options);
+
+    // COUNT
+    int countCars(const CarSearchOptions &options);
 
 private:
     Database &database;

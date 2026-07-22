@@ -31,6 +31,8 @@ CarAPI
 
 # Vendored external dependencies (fetched via CPM/FetchContent)
 external/Crow/
+external/jwt-cpp/
+external/libbcrypt/
 
 # Database file (contains runtime data)
 database/*.db
